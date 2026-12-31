@@ -1,5 +1,7 @@
 # Longshot Shell
 
+![Terminal capture of longshot-shell --demo --once with color: the gradient LONGSHOT banner above the sample market table with YES bars, spread, 24-hour volume and change columns, all fictional sample data](docs/images/demo-terminal.png)
+
 `longshot-shell` is the public preview edition of **Longshot**, a terminal
 watcher for Polymarket and Kalshi prediction markets. It showcases the look and
 feel: the gradient ASCII banner, the compact layout for small screens, and the
@@ -20,7 +22,8 @@ Pure Go standard library, a single static binary for Linux `amd64` and `arm64`
 ```
 
 The script picks the prebuilt binary in `bin/` for your CPU, or builds from
-source if Go is installed, then verifies it with `--version`. Manual build:
+source if Go is installed, then verifies it with `--version`. Building from source requires
+Go 1.27.5 or newer (`go.mod` pins `toolchain go1.27.5`). Manual build:
 
 ```sh
 make test
